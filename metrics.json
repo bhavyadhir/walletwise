@@ -1,0 +1,21 @@
+{
+  "model": {
+    "test_rows": 800,
+    "known": {
+      "ml": 1.0,
+      "keywords": 0.359
+    },
+    "unseen": {
+      "flagged_for_review": 0.838,
+      "accuracy_when_confident": 0.185,
+      "keywords": 0.122
+    }
+  },
+  "cleaning": {
+    "rows_in": 665,
+    "duplicates": 15,
+    "bad_amount": 8,
+    "bad_date": 6,
+    "rows_out": 636
+  }
+}
